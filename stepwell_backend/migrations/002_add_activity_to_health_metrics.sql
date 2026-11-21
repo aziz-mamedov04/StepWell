@@ -1,0 +1,7 @@
+USE stepwell;
+
+ALTER TABLE health_metrics
+  ADD COLUMN IF NOT EXISTS steps INT NOT NULL DEFAULT 0;
+
+ALTER TABLE health_metrics
+  ADD COLUMN IF NOT EXISTS streak INT NOT NULL DEFAULT 0;
